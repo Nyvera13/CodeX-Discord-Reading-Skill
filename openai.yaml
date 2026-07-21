@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discord Reading"
+  short_description: "Read Discord history accurately and safely"
+  default_prompt: "Use $discord-reading-skill to read this Discord channel and provide an evidence-backed summary."
